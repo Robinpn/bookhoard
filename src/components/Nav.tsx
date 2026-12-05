@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Search } from './Search'
 
 export const Nav = () => {
   const [isOpen, setIsOpen] = useState(false)
@@ -14,6 +15,7 @@ export const Nav = () => {
   return (
     <div className="w-full min-h-20 flex flex-row justify-between items-center relative">
       <div className="h-10 w-10 rounded-full bg-amber-400"></div>
+      <Search />
       {isOpen ? <MobileMenu /> : <></>}
       {/* Hamburger */}
       <div
